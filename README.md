@@ -1,202 +1,68 @@
-# Thabang Setlhako 👋
+# Thabang Raymond Setlhako 👋
 
-### Java Backend Developer in Progress
+### Backend Developer | Java & Spring Boot
 
-Building backend applications with Java, Spring Boot and PostgreSQL.
+I'm a BSc IT (Software Engineering) student at Eduvos, South Africa, passionate about building backend applications, designing REST APIs and working with databases.
 
----
-
-\<table> \<tr> \<td width="60%" valign="top">
-
-### 👨🏽‍💻 ABOUT ME
-
-I'm a BSc Information Technology (Software Engineering) student at Eduvos, South Africa.
-
-My main focus is backend development, particularly Java and Spring Boot. I enjoy designing APIs, working with databases and building practical software applications.
-
-**Currently focused on:**
-
-- Backend engineering
-- REST API development
-- Database integration
-- Software architecture
-
-\</td> \<td width="40%" valign="top">
-
-### 🎯 DEVELOPER PROFILE
-
-**Primary language:** Java
-
-**Framework:** Spring Boot
-
-**Database:** PostgreSQL
-
-**API testing:** Postman
-
-**Goal:** Backend Software Engineer
-
-\</td> \</tr> \</table>
+**Currently focused on:** Java · Spring Boot · PostgreSQL
 
 ---
 
-## 🧩 TECHNOLOGY TOOLBOX
+## 🛠️ Tech Stack
 
-\<table>
-\<tr>
-\<td align="center" width="33%">
-
-### ☕ BACKEND
-
-Java
-
-Spring Boot
-
-REST APIs
-
-\</td> \<td align="center" width="33%">
-
-### 🗄️ DATABASE
-
-PostgreSQL
-
-SQL
-
-Hibernate / JPA
-
-\</td> \<td align="center" width="33%">
-
-### 🛠️ TOOLS
-
-IntelliJ IDEA
-
-Postman
-
-Git & GitHub
-
-\</td> \</tr> \</table>
+`Java` `Spring Boot` `PostgreSQL` `REST APIs` `Hibernate` `Postman` `Git`
 
 ---
 
-## 🚀 SELECTED PROJECTS
+## 🚀 Featured Projects
 
-\<table> \<tr> \<td width="50%" valign="top">
+| Project | Description |
+|---|---|
+| **SupportDesk** | Backend support desk application |
+| **Student REST API** | Java REST API with Spring Boot and PostgreSQL |
+| **Java SE Learning** | Java programming fundamentals and practical exercises |
 
-### 🎫 SupportDesk
-
-**Backend Application**
-
-A support desk application exploring backend architecture, application logic and database integration.
-
-`JAVA` `SPRING BOOT` `POSTGRESQL`
-
-**Status:** In development.
-
-\</td> \<td width="50%" valign="top">
-
-### 🔌 Student REST API
-
-**Backend API**
-
-A Spring Boot REST API project with PostgreSQL integration, request validation and CRUD operations.
-
-`JAVA` `REST` `SQL`
-
-[View project →](https://github.com/Raymond-Setlhako/Java-Backend-Development-REST-API-s)
-
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
-
-### ☕ Java SE Learning
-
-**Programming Fundamentals**
-
-Practical exercises and projects covering Java fundamentals and object-oriented programming.
-
-[View project →](https://github.com/Raymond-Setlhako/java-se-learning)
-
-\</td> \<td width="50%" valign="top">
-
-### ⚙️ Backend Engineering
-
-**Technical Exploration**
-
-Learning how APIs, application layers and databases work together to build software systems.
-
-`ARCHITECTURE` `API DESIGN` `DATABASES`
-
-\</td> \</tr> \</table>
+- [Student REST API →](https://github.com/Raymond-Setlhako/Java-Backend-Development-REST-API-s)
+- [Java SE Learning →](https://github.com/Raymond-Setlhako/java-se-learning)
 
 ---
 
-## ⚙️ HOW BACKEND SYSTEMS WORK
-
-### 01 — API Communication
+## ⚙️ Backend Architecture
 
 ```mermaid
 flowchart LR
-    A["CLIENT"] -->|"HTTP Request"| B["SPRING BOOT"]
-    B -->|"Database Query"| C[("POSTGRESQL")]
-    C -->|"Data"| B
-    B -->|"JSON Response"| A
+    A["Client"] --> B["Spring Boot API"]
+    B --> C["Service Layer"]
+    C --> D["Repository"]
+    D --> E[("PostgreSQL")]
 
     classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
     classDef dark fill:#1E40AF,stroke:#60A5FA,color:#FFFFFF,stroke-width:2px
 
-    class A,B blue
-    class C dark
+    class A,B,C,D blue
+    class E dark
 ```
-
-### 02 — Spring Boot Architecture
-
-```mermaid
-flowchart TD
-    A["REST Controller"] --> B["Service Layer"]
-    B --> C["Repository Layer"]
-    C --> D[("PostgreSQL")]
-
-    classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A
-    classDef dark fill:#1E40AF,stroke:#60A5FA,color:#FFFFFF
-
-    class A,B,C blue
-    class D dark
-```
-
-### 03 — CRUD Operations
-
-| CREATE | READ | UPDATE      | DELETE |
-| ------ | ---- | ----------- | ------ |
-| POST   | GET  | PUT / PATCH | DELETE |
 
 ---
 
-## 📍 DEVELOPMENT JOURNEY
+## 📚 Currently Learning
 
-```mermaid
-flowchart LR
-    A["Java"] --> B["SQL"]
-    B --> C["Spring Boot"]
-    C --> D["REST APIs"]
-    D --> E["Security"]
-    E --> F["Testing"]
-    F --> G["Deployment"]
-
-    classDef blue fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px
-    class A,B,C,D,E,F,G blue
-```
-
-My focus is to turn what I learn into practical projects and progressively develop production-ready backend engineering skills.
+- Advanced Spring Boot
+- REST API design
+- Database management
+- Authentication and security
+- Testing and deployment
 
 ---
 
-## 🤝 LET'S CONNECT
+## 🤝 Connect
 
+[GitHub](https://github.com/Raymond-Setlhako)
 
+<div align="center">
 
----
+**Building behind the scenes.**
 
-\<div align="center">
+*Learn · Build · Improve.*
 
-### BUILDING BEHIND THE SCENES.
-
-**Learn · Build · Test · Improve**
-
-\</div>
+</div>
